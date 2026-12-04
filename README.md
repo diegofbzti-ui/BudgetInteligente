@@ -34,13 +34,13 @@ A mensagem é repassada ao `DashboardFinanceiro`, exibida no banner `.alert-auto
 
 ## Prints da Aplicação
 > Substitua os caminhos abaixo pelas suas capturas de tela (ex.: pasta `prints/` no repositório):
-* `![Dashboard Financeiro](prints/dashboard.png)` — Visão geral de contas, gráfico, tabela e ação "Dar Baixa".
-* `![Novo Lançamento](prints/novo-lancamento.png)` — Cadastro de lançamentos com máscara de valor e seleção de conta/categoria/tipo.
-* `![Automação Inteligente](prints/alerta-automacao.png)` — Banner de recomendação/alerta exibido no dashboard.
-* `![Transferência / Reserva](prints/transferencia-reserva.png)` — Modal/fluxo de transferência entre contas e reservas.
+* `![Dashboard Financeiro](DASHBOARD.png)` — Visão geral de contas, gráfico, tabela e ação "Dar Baixa".
+* `![Novo Lançamento](prints/LANCAMENTO_DESPESA.png)` — Cadastro de lançamentos com máscara de valor e seleção de conta/categoria/tipo.
+* `![Automação Inteligente](ALERT_AUTOMACAO.png)` — Banner de recomendação/alerta exibido no dashboard.
+* `![Transferência / Reserva](TRANFERENCIA_SALDO_CONTA.png)` — Modal/fluxo de transferência entre contas e reservas.
 
 ## Como Testar a Solução
-1. Acesse o link publicado da aplicação OutSystems: `[INSIRA_AQUI_O_LINK_DA_APLICACAO]`.
+1. Acesse o link publicado da aplicação OutSystems: `[https://personal-2nmmcbim.outsystemscloud.com/BudgetInteligente/]`.
 2. Cadastre ou confira as contas em `CaixaBanco` e crie um lançamento em **Novo Lançamento** (teste uma despesa que reduza o saldo abaixo do limite para ver o alerta automático ou uma receita alta para ver a sugestão de reserva).
 3. No `DashboardFinanceiro`, confirme a exibição da mensagem automática (que desaparece sozinha após 5 segundos) e verifique os saldos e gráficos.
 4. Clique em **"Dar Baixa"** em um lançamento pendente para validar a atualização do status e do saldo.
