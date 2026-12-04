@@ -40,7 +40,8 @@ A mensagem é repassada ao `DashboardFinanceiro`, exibida no banner `.alert-auto
 * `![Transferência / Reserva](TRANFERENCIA_SALDO_CONTA.png)` — Modal/fluxo de transferência entre contas e reservas.
 
 ## Como Testar a Solução
-1. Acesse o link publicado da aplicação OutSystems: `[https://personal-2nmmcbim.outsystemscloud.com/BudgetInteligente/]`.
+1. Acesse o link publicado da aplicação OutSystems: 
+`[https://personal-2nmmcbim.outsystemscloud.com/BudgetInteligente/]`.
 2. Cadastre ou confira as contas em `CaixaBanco` e crie um lançamento em **Novo Lançamento** (teste uma despesa que reduza o saldo abaixo do limite para ver o alerta automático ou uma receita alta para ver a sugestão de reserva).
 3. No `DashboardFinanceiro`, confirme a exibição da mensagem automática (que desaparece sozinha após 5 segundos) e verifique os saldos e gráficos.
 4. Clique em **"Dar Baixa"** em um lançamento pendente para validar a atualização do status e do saldo.
